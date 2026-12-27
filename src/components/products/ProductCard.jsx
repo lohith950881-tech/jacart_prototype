@@ -15,6 +15,8 @@ export default function ProductCard({ product }) {
         <Link to={`/products/${product.id}`} className="block">
           <div className="relative mb-4 aspect-square w-full overflow-hidden rounded-xl">
             <ProductVisual
+              image={product.image}
+              alt={product.name}
               icon={product.icon}
               category={product.category}
               accentBg={product.accentBg}

@@ -48,6 +48,7 @@ export function CartProvider({ children }) {
           name: liveProduct.name,
           category: liveProduct.category,
           price: liveProduct.price,
+          image: liveProduct.image,
           icon: liveProduct.icon,
           accentBg: liveProduct.accentBg,
           quantity,

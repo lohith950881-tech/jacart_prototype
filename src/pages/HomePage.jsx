@@ -75,10 +75,10 @@ export default function HomePage() {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/admin"
+                to="/orders"
                 className="inline-flex items-center gap-2 rounded-full border border-[#D2D2D7] bg-white px-6 py-3 text-sm font-medium text-[#1D1D1F] transition-colors hover:bg-[#E8E8ED]"
               >
-                <span>Open Admin Console</span>
+                <span>Track Orders</span>
               </Link>
             </div>
           </div>
@@ -97,8 +97,13 @@ export default function HomePage() {
                   In stock
                 </span>
               </div>
-              <div className="my-5 flex h-44 items-center justify-center rounded-2xl bg-[#EEF2FF]">
-                <div className="text-center">
+              <div className="my-5 flex h-52 items-center justify-between gap-4 overflow-hidden rounded-2xl bg-[#F5F5F7] p-5">
+                <img
+                  src="/images/headphones.jpg"
+                  alt="Studio Wireless ANC Headphones"
+                  className="h-44 w-44 rounded-xl object-cover shadow-xs"
+                />
+                <div className="flex-1 text-right">
                   <p className="font-mono text-xs text-[#00458F]">SKU: JAC-EL-101</p>
                   <p className="mt-2 text-3xl font-bold text-[#1D1D1F] tabular-nums">
                     {formatINR(2999)}
@@ -225,19 +230,19 @@ export default function HomePage() {
                 Live Inventory Sync
               </span>
               <h3 className="mt-4 text-2xl font-semibold tracking-tight text-[#1D1D1F]">
-                Connected Storefront & Admin Console
+                Real-Time Stock Availability
               </h3>
               <p className="mt-2 text-sm text-[#6E6E73]">
-                Place a simulated order and watch stock levels deduct immediately in the Admin
-                Inventory table. Cancel an eligible order to see stock restored.
+                Every product displays live simulated stock levels. Cancel an eligible order
+                anytime from My Orders to automatically restore inventory.
               </p>
             </div>
             <div className="mt-6">
               <Link
-                to="/admin/inventory"
+                to="/orders"
                 className="inline-flex items-center gap-2 rounded-full border border-[#D2D2D7] bg-white px-5 py-2.5 text-xs font-medium text-[#1D1D1F] hover:bg-[#E8E8ED]"
               >
-                Inspect inventory
+                View my orders
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>

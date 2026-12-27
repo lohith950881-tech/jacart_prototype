@@ -19,6 +19,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 142,
     icon: 'Headphones',
+    image: '/images/headphones.jpg',
     accentBg: '#EEF2FF',
   },
   {
@@ -38,6 +39,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 98,
     icon: 'Watch',
+    image: '/images/smartwatch.svg',
     accentBg: '#ECFDF5',
   },
   {
@@ -57,6 +59,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.9,
     reviewsCount: 76,
     icon: 'Keyboard',
+    image: '/images/keyboard.svg',
     accentBg: '#F5F5F7',
   },
   {
@@ -76,6 +79,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.6,
     reviewsCount: 210,
     icon: 'Zap',
+    image: '/images/charger.svg',
     accentBg: '#FEF3C7',
   },
   {
@@ -95,6 +99,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.5,
     reviewsCount: 64,
     icon: 'Mouse',
+    image: '/images/mouse.svg',
     accentBg: '#F0F9FF',
   },
   {
@@ -114,6 +119,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 115,
     icon: 'Speaker',
+    image: '/images/speaker.svg',
     accentBg: '#FFF1F2',
   },
   {
@@ -133,6 +139,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.6,
     reviewsCount: 89,
     icon: 'Cpu',
+    image: '/images/hub.svg',
     accentBg: '#F5F5F7',
   },
   {
@@ -152,6 +159,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 53,
     icon: 'BatteryCharging',
+    image: '/images/powerbank.svg',
     accentBg: '#ECF0FF',
   },
 
@@ -173,6 +181,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 184,
     icon: 'Shirt',
+    image: '/images/tshirt.jpg',
     accentBg: '#F5F5F7',
   },
   {
@@ -192,6 +201,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 62,
     icon: 'Shirt',
+    image: '/images/overshirt.svg',
     accentBg: '#FEF3C7',
   },
   {
@@ -211,6 +221,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.9,
     reviewsCount: 91,
     icon: 'Shirt',
+    image: '/images/hoodie.svg',
     accentBg: '#EEF2FF',
   },
   {
@@ -230,6 +241,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.6,
     reviewsCount: 108,
     icon: 'Scissors',
+    image: '/images/chinos.svg',
     accentBg: '#F0F9FF',
   },
   {
@@ -249,6 +261,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 47,
     icon: 'Layers',
+    image: '/images/socks.svg',
     accentBg: '#ECFDF5',
   },
   {
@@ -268,6 +281,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 39,
     icon: 'Wind',
+    image: '/images/windbreaker.svg',
     accentBg: '#F5F5F7',
   },
   {
@@ -287,6 +301,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.5,
     reviewsCount: 34,
     icon: 'Sun',
+    image: '/images/cap.svg',
     accentBg: '#FFF1F2',
   },
 
@@ -308,6 +323,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.9,
     reviewsCount: 256,
     icon: 'Wheat',
+    image: '/images/rice.svg',
     accentBg: '#FEF3C7',
   },
   {
@@ -327,6 +343,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 132,
     icon: 'Coffee',
+    image: '/images/coffee.jpg',
     accentBg: '#F5F5F7',
   },
   {
@@ -346,6 +363,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 87,
     icon: 'Droplet',
+    image: '/images/oliveoil.svg',
     accentBg: '#ECFDF5',
   },
   {
@@ -365,6 +383,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 119,
     icon: 'Sparkles',
+    image: '/images/honey.svg',
     accentBg: '#FEF3C7',
   },
   {
@@ -384,6 +403,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 94,
     icon: 'Nut',
+    image: '/images/almonds.svg',
     accentBg: '#FFF1F2',
   },
   {
@@ -403,6 +423,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.6,
     reviewsCount: 68,
     icon: 'Leaf',
+    image: '/images/tea.svg',
     accentBg: '#ECFDF5',
   },
   {
@@ -422,6 +443,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 151,
     icon: 'Wheat',
+    image: '/images/oats.svg',
     accentBg: '#F0F9FF',
   },
 
@@ -443,6 +465,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 73,
     icon: 'LampDesk',
+    image: '/images/desklamp.jpg',
     accentBg: '#EEF2FF',
   },
   {
@@ -462,6 +485,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.9,
     reviewsCount: 165,
     icon: 'CupSoda',
+    image: '/images/flask.svg',
     accentBg: '#F0F9FF',
   },
   {
@@ -481,6 +505,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.7,
     reviewsCount: 58,
     icon: 'Square',
+    image: '/images/deskmat.svg',
     accentBg: '#F5F5F7',
   },
   {
@@ -500,6 +525,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 112,
     icon: 'BookOpen',
+    image: '/images/notebook.svg',
     accentBg: '#FEF3C7',
   },
   {
@@ -519,6 +545,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.8,
     reviewsCount: 81,
     icon: 'Laptop',
+    image: '/images/laptopstand.svg',
     accentBg: '#ECF0FF',
   },
   {
@@ -538,6 +565,7 @@ export const INITIAL_PRODUCTS = [
     rating: 4.6,
     reviewsCount: 44,
     icon: 'Coffee',
+    image: '/images/mug.svg',
     accentBg: '#ECFDF5',
   },
 ];

@@ -98,6 +98,8 @@ export default function ProductDetailsPage() {
         <div className="lg:col-span-6">
           <div className="aspect-square w-full overflow-hidden rounded-3xl border border-[#E5E5EA]">
             <ProductVisual
+              image={product.image}
+              alt={product.name}
               icon={product.icon}
               category={product.category}
               accentBg={product.accentBg}

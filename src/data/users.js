@@ -59,4 +59,20 @@ export const INITIAL_USERS = [
     },
     joinedAt: '2026-07-01',
   },
+  {
+    id: 'usr-prod-01',
+    name: 'Vikram Patel (Producer)',
+    email: 'producer@jacart.in',
+    phone: '+91 98111 22334',
+    address: 'JACART Supply Partner Park, Peenya Industrial Area, Bengaluru - 560058',
+    role: 'producer',
+    companyName: 'Apex Craft & Electronics Supply',
+    password: 'producer123',
+    preferences: {
+      newsletter: false,
+      orderUpdates: true,
+      preferredPayment: 'N/A',
+    },
+    joinedAt: '2026-07-15',
+  },
 ];

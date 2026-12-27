@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Eye, EyeOff, Mail, Lock, ShieldAlert, UserCheck, ShieldCheck } from 'lucide-react';
+import { Eye, EyeOff, Mail, Lock, ShieldAlert, UserCheck } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export default function LoginPage() {
@@ -120,29 +120,19 @@ export default function LoginPage() {
           </button>
         </form>
 
-        {/* One-Click Demo Access */}
+        {/* One-Click Demo Customer Access */}
         <div className="mt-6 border-t border-[#E5E5EA] pt-5">
           <p className="mb-3 text-center text-xs font-medium text-[#6E6E73]">
-            Quick Presentation Access (No Credentials Required)
+            Quick Presentation Access (Customer Demo)
           </p>
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-            <button
-              type="button"
-              onClick={() => handleDemo('customer')}
-              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#D2D2D7] bg-[#F5F5F7] px-4 py-2 text-xs font-medium text-[#1D1D1F] transition-colors hover:bg-[#E8E8ED]"
-            >
-              <UserCheck className="h-3.5 w-3.5 text-[#0071E3]" />
-              <span>Demo Customer</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleDemo('admin')}
-              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#D2D2D7] bg-[#F5F5F7] px-4 py-2 text-xs font-medium text-[#1D1D1F] transition-colors hover:bg-[#E8E8ED]"
-            >
-              <ShieldCheck className="h-3.5 w-3.5 text-[#0071E3]" />
-              <span>Demo Admin</span>
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={() => handleDemo('customer')}
+            className="flex w-full items-center justify-center gap-1.5 rounded-full border border-[#D2D2D7] bg-[#F5F5F7] px-4 py-2.5 text-xs font-medium text-[#1D1D1F] transition-colors hover:bg-[#E8E8ED]"
+          >
+            <UserCheck className="h-3.5 w-3.5 text-[#0071E3]" />
+            <span>Demo Customer Login</span>
+          </button>
         </div>
 
         <p className="mt-6 text-center text-sm text-[#6E6E73]">

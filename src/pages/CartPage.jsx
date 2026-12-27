@@ -63,6 +63,8 @@ export default function CartPage() {
                 <div className="flex items-center gap-4">
                   <Link to={`/products/${item.id}`} className="h-20 w-20 shrink-0">
                     <ProductVisual
+                      image={item.image || liveProduct?.image}
+                      alt={item.name}
                       icon={item.icon}
                       category={item.category}
                       accentBg={item.accentBg}

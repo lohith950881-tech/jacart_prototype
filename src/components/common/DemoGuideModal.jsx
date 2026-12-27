@@ -11,8 +11,8 @@ const DEMO_STEPS = [
   { step: 7, title: 'Simulate payment', path: '/checkout' },
   { step: 8, title: 'View order confirmation', path: '/orders' },
   { step: 9, title: 'Open order history', path: '/orders' },
-  { step: 10, title: 'Open admin dashboard', path: '/admin' },
-  { step: 11, title: 'View updated inventory', path: '/admin/inventory' },
+  { step: 10, title: 'Open Admin Portal (/admin/login)', path: '/admin/login' },
+  { step: 11, title: 'Open Producer Portal (/producer/login)', path: '/producer/login' },
   { step: 12, title: 'Reset demo data (in footer or sidebar)', path: '/' },
 ];
 

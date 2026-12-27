@@ -29,10 +29,7 @@ export function AuthProvider({ children }) {
 
   const demoLogin = (role = 'customer') => {
     const users = storageService.getUsers();
-    const target =
-      role === 'admin'
-        ? users.find((u) => u.role === 'admin')
-        : users.find((u) => u.role === 'customer');
+    const target = users.find((u) => u.role === role);
     if (target) {
       setUser(target);
       toast.success(`Signed in as ${target.name} (Demo)`);
@@ -94,6 +91,7 @@ export function AuthProvider({ children }) {
         user,
         isAuthenticated: Boolean(user),
         isAdmin: user?.role === 'admin',
+        isProducer: user?.role === 'producer',
         login,
         demoLogin,
         register,

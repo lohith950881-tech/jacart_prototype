@@ -73,7 +73,14 @@ export const storageService = {
   initializeDemoData,
   resetDemoData,
 
-  getProducts: () => safeRead(STORAGE_KEYS.PRODUCTS, INITIAL_PRODUCTS),
+  getProducts: () => {
+    const stored = safeRead(STORAGE_KEYS.PRODUCTS, INITIAL_PRODUCTS);
+    return stored.map((p) => {
+      if (p.image) return p;
+      const fallback = INITIAL_PRODUCTS.find((init) => init.id === p.id);
+      return fallback?.image ? { ...p, image: fallback.image } : p;
+    });
+  },
   saveProducts: (products) => {
     safeWrite(STORAGE_KEYS.PRODUCTS, products);
     safeWrite(STORAGE_KEYS.INVENTORY, buildInventorySnapshot(products));
@@ -87,7 +94,13 @@ export const storageService = {
   getOrders: () => safeRead(STORAGE_KEYS.ORDERS, INITIAL_ORDERS),
   saveOrders: (orders) => safeWrite(STORAGE_KEYS.ORDERS, orders),
 
-  getUsers: () => safeRead(STORAGE_KEYS.USERS, INITIAL_USERS),
+  getUsers: () => {
+    const stored = safeRead(STORAGE_KEYS.USERS, INITIAL_USERS);
+    const missing = INITIAL_USERS.filter(
+      (init) => !stored.some((u) => u.email.toLowerCase() === init.email.toLowerCase())
+    );
+    return missing.length > 0 ? [...stored, ...missing] : stored;
+  },
   saveUsers: (users) => safeWrite(STORAGE_KEYS.USERS, users),
 
   getCurrentUser: () => safeRead(STORAGE_KEYS.USER, null),

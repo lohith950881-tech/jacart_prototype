@@ -6,7 +6,6 @@ import {
   User,
   Menu,
   X,
-  ShieldCheck,
   Sparkles,
   LogOut,
 } from 'lucide-react';
@@ -64,12 +63,6 @@ export default function Navbar({ onOpenDemoGuide }) {
           </NavLink>
           <NavLink to="/orders" className={navLinkClass}>
             Orders
-          </NavLink>
-          <NavLink to="/admin" className={navLinkClass}>
-            <span className="inline-flex items-center gap-1">
-              <ShieldCheck className="h-3.5 w-3.5 text-[#0071E3]" />
-              Admin
-            </span>
           </NavLink>
         </nav>
 
@@ -186,13 +179,6 @@ export default function Navbar({ onOpenDemoGuide }) {
               className="rounded-xl px-3 py-2 text-sm font-medium text-[#1D1D1F] hover:bg-[#F5F5F7]"
             >
               Customer Profile
-            </Link>
-            <Link
-              to="/admin"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-xl px-3 py-2 text-sm font-medium text-[#0071E3] hover:bg-[#ECF0FF]"
-            >
-              Admin Dashboard
             </Link>
             {isAuthenticated ? (
               <button

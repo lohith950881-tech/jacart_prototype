@@ -78,9 +78,6 @@ export default function Footer({ onOpenDemoGuide }) {
               Presentation Tools
             </h4>
             <div className="mt-3 flex flex-col items-start gap-2.5">
-              <Link to="/admin" className="text-sm text-[#6E6E73] hover:text-[#1D1D1F]">
-                Admin Dashboard
-              </Link>
               <button
                 type="button"
                 onClick={onOpenDemoGuide}
@@ -103,7 +100,15 @@ export default function Footer({ onOpenDemoGuide }) {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-[#D2D2D7]/60 pt-6 text-xs text-[#6E6E73] sm:flex-row">
           <p>JACART Academic Prototype — Browser-local simulated data only.</p>
-          <p>Prices shown in Indian Rupees (₹) • Built with React, Vite & Tailwind CSS</p>
+          <div className="flex items-center gap-3">
+            <Link to="/admin/login" className="hover:text-[#1D1D1F]">
+              Admin Portal
+            </Link>
+            <span>•</span>
+            <Link to="/producer/login" className="hover:text-[#1D1D1F]">
+              Producer Portal
+            </Link>
+          </div>
         </div>
       </div>
 

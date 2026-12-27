@@ -21,6 +21,10 @@ import ProfilePage from './pages/ProfilePage';
 import AdminDashboard from './pages/AdminDashboard';
 import InventoryPage from './pages/InventoryPage';
 import AdminOrdersPage from './pages/AdminOrdersPage';
+import AdminLoginPage from './pages/AdminLoginPage';
+import ProducerLoginPage from './pages/ProducerLoginPage';
+import ProducerDashboard from './pages/ProducerDashboard';
+import RoleRoute from './components/auth/RoleRoute';
 import NotFoundPage from './pages/NotFoundPage';
 
 function ScrollToTop() {
@@ -68,8 +72,29 @@ export default function App() {
                 <Route path="*" element={<NotFoundPage />} />
               </Route>
 
-              {/* Admin Console Routes */}
-              <Route path="/admin" element={<AdminLayout />}>
+              {/* Separate Admin & Producer Logins */}
+              <Route path="/admin/login" element={<AdminLoginPage />} />
+              <Route path="/producer/login" element={<ProducerLoginPage />} />
+
+              {/* Protected Producer Portal */}
+              <Route
+                path="/producer"
+                element={
+                  <RoleRoute allowedRole="producer" redirectTo="/producer/login">
+                    <ProducerDashboard />
+                  </RoleRoute>
+                }
+              />
+
+              {/* Protected Admin Console Routes */}
+              <Route
+                path="/admin"
+                element={
+                  <RoleRoute allowedRole="admin" redirectTo="/admin/login">
+                    <AdminLayout />
+                  </RoleRoute>
+                }
+              >
                 <Route index element={<AdminDashboard />} />
                 <Route path="inventory" element={<InventoryPage />} />
                 <Route path="orders" element={<AdminOrdersPage />} />
